@@ -1,0 +1,8 @@
+D:\Zadanie1\Zadanie\bin\Debug\Zadanie.exe.config
+D:\Zadanie1\Zadanie\bin\Debug\Zadanie.exe
+D:\Zadanie1\Zadanie\bin\Debug\Zadanie.pdb
+D:\Zadanie1\Zadanie\obj\Debug\Zadanie.csproj.AssemblyReference.cache
+D:\Zadanie1\Zadanie\obj\Debug\Zadanie.csproj.SuggestedBindingRedirects.cache
+D:\Zadanie1\Zadanie\obj\Debug\Zadanie.csproj.CoreCompileInputs.cache
+D:\Zadanie1\Zadanie\obj\Debug\Zadanie.exe
+D:\Zadanie1\Zadanie\obj\Debug\Zadanie.pdb
