@@ -2,6 +2,8 @@
 using System.Collections.Generic;
 using System.Linq;
 
+// Комментарий
+
 namespace LinqToObjectsTasks
 {
     class Program1
